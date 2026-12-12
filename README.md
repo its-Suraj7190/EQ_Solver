@@ -20,11 +20,13 @@
 
 # 📂 Project Structure :
 ```text
-EQ_Solver/
-├── includes.h
-├── source_code.c
-├── README.md
-└── docs/
+EQ_Solver
+├── docs
+├── includes
+├── src
+├── Makefile
+├── gitignore
+└── README.md
 ```
 
 # ⚙️ Build and Run :
